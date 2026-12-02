@@ -1,7 +1,7 @@
 // Package followupboss is a small, dependency-free Go client + MCP tool
 // surface for the Follow Up Boss REST API (https://api.followupboss.com/v1).
 //
-// Authentication
+// # Authentication
 //
 // Follow Up Boss uses HTTP Basic auth: the user's API key is the username and
 // the password is left blank (https://docs.followupboss.com/reference/authentication).

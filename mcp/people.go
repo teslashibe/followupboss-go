@@ -9,15 +9,15 @@ import (
 
 // ListPeopleInput is the typed input for followupboss_list_people.
 type ListPeopleInput struct {
-	Name      string `json:"name,omitempty" jsonschema:"description=Partial name match (e.g. drew matches Andrew)"`
-	Email     string `json:"email,omitempty" jsonschema:"description=Exact email to search for"`
-	Phone     string `json:"phone,omitempty" jsonschema:"description=Phone number to search for"`
-	Stage     string `json:"stage,omitempty" jsonschema:"description=Stage name (e.g. Lead Trash)"`
-	Tags      string `json:"tags,omitempty" jsonschema:"description=Comma-separated tags; matches any"`
-	Sort      string `json:"sort,omitempty" jsonschema:"description=Sort order (default created)"`
-	Fields    string `json:"fields,omitempty" jsonschema:"description=Comma-separated fields or allFields"`
-	Limit     int    `json:"limit,omitempty" jsonschema:"description=Max results 1-100,minimum=1,maximum=100"`
-	Offset    int    `json:"offset,omitempty" jsonschema:"description=Rows to skip,minimum=0"`
+	Name   string `json:"name,omitempty" jsonschema:"description=Partial name match (e.g. drew matches Andrew)"`
+	Email  string `json:"email,omitempty" jsonschema:"description=Exact email to search for"`
+	Phone  string `json:"phone,omitempty" jsonschema:"description=Phone number to search for"`
+	Stage  string `json:"stage,omitempty" jsonschema:"description=Stage name (e.g. Lead Trash)"`
+	Tags   string `json:"tags,omitempty" jsonschema:"description=Comma-separated tags; matches any"`
+	Sort   string `json:"sort,omitempty" jsonschema:"description=Sort order (default created)"`
+	Fields string `json:"fields,omitempty" jsonschema:"description=Comma-separated fields or allFields"`
+	Limit  int    `json:"limit,omitempty" jsonschema:"description=Max results 1-100,minimum=1,maximum=100"`
+	Offset int    `json:"offset,omitempty" jsonschema:"description=Rows to skip,minimum=0"`
 }
 
 func listPeople(ctx context.Context, c *followupboss.Client, in ListPeopleInput) (any, error) {
