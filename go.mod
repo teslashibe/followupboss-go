@@ -2,6 +2,8 @@ module github.com/teslashibe/followupboss-go
 
 go 1.25
 
+toolchain go1.26.11
+
 require github.com/teslashibe/mcptool v0.1.1
 
 require (
